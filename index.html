@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>احجز استشارة مجانية | صانع محتوى ومسوق بالنتائج</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;family=Tajawal:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --bg-0:#060A14;
+    --bg-1:#0C1424;
+    --glass:rgba(255,255,255,0.04);
+    --glass-border:rgba(255,255,255,0.08);
+    --blue:#2F6FED;
+    --blue-2:#5B9CFF;
+    --cyan:#38D6E0;
+    --white:#F4F7FC;
+    --muted:#8C96AC;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--bg-0);
+    color:var(--white);
+    font-family:'Tajawal',sans-serif;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px 20px;
+    position:relative;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:'';position:fixed;top:-200px;left:50%;transform:translateX(-50%);
+    width:900px;height:600px;
+    background:radial-gradient(circle,rgba(47,111,237,.16) 0%,transparent 70%);
+    pointer-events:none;
+  }
+  h1,h2,.display{font-family:'Cairo',sans-serif;}
+  .card{
+    width:100%;max-width:480px;
+    background:var(--glass);
+    border:1px solid var(--glass-border);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-radius:28px;
+    padding:48px 36px;
+    text-align:center;
+    position:relative;
+    z-index:1;
+  }
+  .avatar{
+    width:110px;height:110px;border-radius:50%;
+    margin:0 auto 24px;
+    background:linear-gradient(150deg,#172545,#0B1426);
+    border:2px solid var(--glass-border);
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;color:var(--muted);
+    overflow:hidden;
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;}
+  .eyebrow{
+    font-size:13px;color:var(--cyan);font-weight:700;
+    margin-bottom:10px;letter-spacing:.3px;
+  }
+  h1{font-size:26px;font-weight:800;line-height:1.5;margin-bottom:16px;}
+  h1 .grad{
+    background:linear-gradient(90deg,var(--blue-2),var(--cyan));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  p.desc{
+    font-size:15px;color:var(--muted);line-height:1.9;
+    margin-bottom:34px;
+  }
+  .btns{display:flex;flex-direction:column;gap:14px;}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    padding:16px 24px;border-radius:100px;
+    font-family:'Cairo',sans-serif;font-weight:700;font-size:15px;
+    cursor:pointer;border:none;transition:.25s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,111,237,.35);}
+  .btn-ghost{background:transparent;border:1px solid var(--glass-border);color:var(--white);}
+  .btn-ghost:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);}
+  .trust{
+    display:flex;justify-content:center;gap:28px;
+    margin-top:32px;padding-top:28px;
+    border-top:1px solid var(--glass-border);
+  }
+  .trust-item b{display:block;font-family:'Cairo',sans-serif;font-size:17px;font-weight:800;}
+  .trust-item span{font-size:11px;color:var(--muted);}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="avatar"><img alt="الصورة الشخصية" src="profile.jpeg"/></div>
+<div class="eyebrow">صانع محتوى ومسوق بالنتائج</div>
+<h1>بساعدك توصل<br/>لـ<span class="grad">نتايج حقيقية</span> من خلال المحتوى</h1>
+<p class="desc">
+    بشتغل على محتوى (ريلز، فيديوهات تعريفية، براندينج بصري) بهدف واحد بس:
+    إنه يوصلك لنتايج فعلية، مش بس مشاهدات. استراتيجية كاملة من الفكرة
+    لحد متابعة النتيجة وتحسينها باستمرار.
+  </p>
+<div class="btns">
+<a class="btn btn-primary" href="#" id="calendlyBtn">احجز موعد مناسب لك</a>
+<a class="btn btn-ghost" href="#" id="consultBtn">احجز استشارة مجانية</a>
+</div>
+<div class="trust">
+<div class="trust-item"><b>محتوى</b><span>مبني على استراتيجية</span></div>
+<div class="trust-item"><b>نتايج</b><span>مش مجرد متابعين</span></div>
+</div>
+</div>
+<script>
+  document.getElementById('calendlyBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    window.open('https://calendly.com/abdulrhmansew/30min', '_blank');
+  });
+  document.getElementById('consultBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    var msg = encodeURIComponent('عايز أحجز استشارة مجانية');
+    window.open('https://wa.me/201019251128?text=' + msg, '_blank');
+  });
+</script>
+</body>
+</html>
